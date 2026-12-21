@@ -1,0 +1,2 @@
+ff2a02d5176dd34afd1cfd558681ac2b0a8878b3b28076f2ce1741418a496aa1  dist/ColorPocket-firefox-1.0.0.zip
+dc663c474df51905bf6de62bfb0f3c8c562d08b54c5b2d296bc4f0e35c059071  dist/ColorPocket-chromium-1.0.0.zip

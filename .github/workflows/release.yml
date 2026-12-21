@@ -1,0 +1,32 @@
+name: Verify extension and prepare a draft release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check package identity and integrity
+        run: |
+          set -euo pipefail
+          version=$(jq -r .version extension/manifest.json)
+          test "$GITHUB_REF_NAME" = "v$version"
+          sha256sum -c SHA256.txt
+          for file in dist/*.zip; do
+            unzip -tq "$file"
+            test "$(unzip -p "$file" manifest.json | jq -r .version)" = "$version"
+          done
+          sed 's|  dist/|  |' SHA256.txt > "$RUNNER_TEMP/SHA256.txt"
+      - name: Attach verified archives to draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name=$(jq -r .name extension/manifest.json)
+          gh release create "$GITHUB_REF_NAME" --verify-tag --draft --target "$GITHUB_SHA" --title "$name ${GITHUB_REF_NAME#v}" --notes-file publishing/Release-notes.md dist/*.zip "$RUNNER_TEMP/SHA256.txt"

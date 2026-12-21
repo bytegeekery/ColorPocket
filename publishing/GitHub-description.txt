@@ -1,0 +1,1 @@
+Pick colors from the visible page, copy HEX, RGB or HSL values and revisit recent colors. A local browser extension by byteGeekery for Firefox and Chromium browsers.

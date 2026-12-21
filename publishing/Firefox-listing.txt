@@ -1,0 +1,39 @@
+Name
+Color Pocket
+
+Suggested slug
+colorpocket-bytegeekery
+
+Summary
+Pick colors from the visible page, copy HEX, RGB or HSL values and revisit recent colors. Made by byteGeekery.
+
+Description
+Pick colors from the visible page, copy HEX, RGB or HSL values and revisit recent colors. Choose a light or dark popup theme. No account or sign-in is needed.
+
+1. Open an ordinary web page. Choose Pick from page in Color Pocket.
+2. Point at a pixel and click or tap it. On desktop you can also position the picker with the arrow keys and press Enter. Escape cancels.
+3. Choose Copy HEX or reopen the extension to copy the HEX, RGB or HSL value. See how the color contrasts with black and white.
+4. Select one of the last 16 distinct colors to use it again. Clear and Confirm clear erase the palette.
+
+Made by byteGeekery
+https://www.bytegeekery.com/
+
+Category
+Web Development
+
+Support email
+contact@bytegeekery.com
+
+Notes to reviewer
+Use a regular HTML page with a colored background. Pick a solid area and compare the selected HEX value with the page color. Reopen the popup and test the RGB and HSL copy buttons and Clear. Sampling uses the visible frame at the time you start. Restart the picker after scrolling or when the page changes. Browser settings and protected sites cannot be sampled. If the page blocks clipboard access, use the popup to copy the value.
+
+Color Pocket uses activeTab and scripting when you choose Pick from page. It takes one temporary snapshot of the visible tab to sample pixels locally. The image is processed in memory. No screenshots or page addresses are saved. Storage keeps up to 16 picked HEX codes and the theme preference locally. Clear removes the color history. The extension writes a value to your clipboard when you choose Copy. It does not read your clipboard.
+
+The submitted ZIP includes all readable JavaScript, HTML and CSS. No minification, bundling, transpilation or remote code is used. The packaging script only adds Firefox-specific manifest fields and creates a ZIP.
+
+Privacy policy
+Color Pocket uses activeTab and scripting when you choose Pick from page. It takes one temporary snapshot of the visible tab to sample pixels locally. The image is processed in memory. No screenshots or page addresses are saved. Storage keeps up to 16 picked HEX codes and the theme preference locally. Clear removes the color history. The extension writes a value to your clipboard when you choose Copy. It does not read your clipboard.
+
+The extension runs locally without accounts, analytics, remote scripts or advertising. No user data is sent to byteGeekery. The byteGeekery credit opens our website only when selected. Removing the extension clears its local extension storage under normal browser settings.
+
+Contact us at contact@bytegeekery.com.

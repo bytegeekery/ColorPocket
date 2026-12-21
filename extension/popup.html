@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Pocket by byteGeekery</title>
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="ui.js"></script>
+
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+ <img src="icons/96.png" alt="">
+ <h1>Color Pocket</h1>
+ <button class="icon push" id="theme" aria-label="Switch theme"></button>
+</header>
+<main>
+<button id="pick" class="primary"><i data-icon="drop"></i>Pick from page</button>
+<section class="panel">
+ <div id="swatch"><span id="caption">Example color</span><button id="copyMain" title="Copy HEX"><span id="hex"></span><i data-icon="copy"></i></button></div>
+ <button class="line" id="rgb"><strong>RGB</strong><span></span><i data-icon="copy"></i></button>
+ <button class="line" id="hsl"><strong>HSL</strong><span></span><i data-icon="copy"></i></button>
+ <div class="row contrast"><span class="grow small">Contrast on</span><span id="white"></span><span id="black"></span></div>
+</section>
+<section class="panel">
+ <div class="row"><h2 class="grow">Recent colors</h2><button class="flat" id="clear" hidden>Clear</button></div>
+ <div id="history"></div>
+ <p class="small" id="hint">Pick a pixel to start your palette. Your last 16 colors stay in this browser.</p>
+</section>
+</main>
+<div id="alert" role="status"></div>
+<footer>
+ <span><i data-icon="lock"></i>Stored locally</span>
+ <span>by <a href="https://www.bytegeekery.com/" target="_blank" rel="noopener noreferrer">byteGeekery</a></span>
+</footer>
+</body>
+</html>
