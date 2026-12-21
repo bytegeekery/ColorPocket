@@ -32,3 +32,7 @@ Color Pocket uses activeTab and scripting when you choose Pick from page. It tak
 The extension folder contains the readable Chromium source. Run `python3 build.py` using Python 3.10 or later to create both archives. The script copies the files unchanged and adds browser-specific settings from firefox.json to the Firefox manifest. It uses only the Python standard library.
 
 Use a regular HTML page with a colored background. Pick a solid area and compare the selected HEX value with the page color. Reopen the popup and test the RGB and HSL copy buttons and Clear. Sampling uses the visible frame at the time you start. Restart the picker after scrolling or when the page changes. Browser settings and protected sites cannot be sampled. If the page blocks clipboard access, use the popup to copy the value.
+
+## License
+
+This Source Code Form is subject to the terms of the [Mozilla Public License, v. 2.0](LICENSE). The source for version 1.0.0 is available [on GitHub](https://github.com/bytegeekery/ColorPocket/tree/v1.0.0).
